@@ -1,9 +1,9 @@
 <h1 id="content">Help content</h1>
 <ul>
     <li>
-        <a href="help.html#gui">GUI application</a>
+        <a href="#gui"> GUI application</a>
         <ul>
-            <li><a href="help.html#select1">Form - Select files 1</a></li>
+            <li><a href="#select1">Form - Select files 1</a></li>
             <li><a href="help.html#select2">Form - Select files 2 - advanced filtering</a></li>
             <li>
                 <a href="help.html#multiple">Form - Multiple edit</a>
